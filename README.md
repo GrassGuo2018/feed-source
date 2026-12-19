@@ -8,12 +8,18 @@ WoTV（沃TV）内置源配置，供 App 直接导入。
 | --- | --- |
 | `config.json` | TVBox 标准配置：9 个点播源 + 2 组直播源（17 个频道） |
 | `live.m3u` | 纯直播播放列表，可单独使用 |
+| `ibox影视仓_代理版.json` | ibox影视仓订阅适用 |
+| `ibox影视仓_代理版_成人版.json`| 含18X |
+| `欧歌影视_代理版_成人版.json` | 影视仓适用，含18X |
 
 ## 导入地址
 
 直连：
 ```
 https://raw.githubusercontent.com/GrassGuo2018/wotv-config/main/config.json
+https://raw.githubusercontent.com/GrassGuo2018/wotv-config/refs/heads/main/2026-12-18_ibox%E5%BD%B1%E8%A7%86%E4%BB%93_%E4%BB%A3%E7%90%86%E7%89%88.json
+https://raw.githubusercontent.com/GrassGuo2018/wotv-config/refs/heads/main/2026-12-18_ibox%E5%BD%B1%E8%A7%86%E4%BB%93_%E4%BB%A3%E7%90%86%E7%89%88_%E6%88%90%E4%BA%BA%E7%89%88.json
+https://raw.githubusercontent.com/GrassGuo2018/wotv-config/refs/heads/main/2026-12-19_%E6%AC%A7%E6%AD%8C%E5%BD%B1%E8%A7%86_%E4%BB%A3%E7%90%86%E7%89%88_%E6%88%90%E4%BA%BA%E7%89%88.json
 ```
 
 国内反代（直连打不开时用这两个，均实测可用）：
